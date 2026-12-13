@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import Logo from '../common/Logo';
 import Button from '../common/Button';
 import './Header.css';
+import { Link } from 'react-router-dom';
 
 const Header = ({ currentPage = 'PÁGINA INICIAL' }) => {
   const [scrolled, setScrolled] = useState(false);
@@ -43,7 +44,7 @@ const Header = ({ currentPage = 'PÁGINA INICIAL' }) => {
           <ul>
             {links.map((link) => (
               <li key={link.id}>
-                <a href={link.url}>{link.nome}</a>
+                <Link to={link.url}>{link.nome}</Link>
               </li>
             ))}
           </ul>

@@ -1,4 +1,4 @@
-
+import { Link } from 'react-router-dom';
 import './Footer.css';
 
 const Footer = () => {
@@ -7,12 +7,12 @@ const Footer = () => {
       <div className="footer-content">
 
         <div className="footer-logo">
-          <a href="/" className="footer-brand">
+          <Link to="/" className="footer-brand">
             <img
               src="/images/altLogo.png"
               alt="Logo TabuSports"
             />
-          </a>
+          </Link>
 
           <p>
             Seu ponto de encontro com a areia.
@@ -27,7 +27,7 @@ const Footer = () => {
           <a href="/#modalidades">Modalidades e quadras</a>
           <a href="/#horarios">Consultar horários</a>
           <a href="/#eventos">Notícias e eventos</a>
-          <a href="/cadastro">Crie sua conta</a>
+          <Link to="/cadastro">Crie sua conta</Link>
         </div>
 
         <div className="footer-horarios">
