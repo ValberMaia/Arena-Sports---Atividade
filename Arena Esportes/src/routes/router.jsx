@@ -13,27 +13,24 @@ const router = createBrowserRouter([
         index: true,
         element: <Home />,
         handle: {
-          header: {
-            currentPage: 'PÁGINA INICIAL',
-          },
+          header: { currentPage: 'PÁGINA INICIAL' },
+          footer: {},
         },
       },
       {
         path: 'cadastro',
         element: <Register />,
         handle: {
-          header: {
-            currentPage: 'CADASTRO DE CLIENTES',
-          },
+          header: { currentPage: 'CADASTRO DE CLIENTES' },
+          footer: {},
         },
       },
       {
         path: 'comunicados',
         element: <Announcements />,
         handle: {
-          header: {
-            currentPage: 'COMUNICADOS E TORNEIOS',
-          },
+          header: { currentPage: 'COMUNICADOS E TORNEIOS' },
+          footer: {},
         },
       },
     ],

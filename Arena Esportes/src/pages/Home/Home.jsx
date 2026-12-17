@@ -1,4 +1,4 @@
-import Header from '../../components/layout/Header';
+import { useOutletContext } from 'react-router-dom';
 import Footer from '../../components/layout/Footer';
 import HeroSection from '../../components/home/HeroSection';
 import StatsBar from '../../components/home/StatsBar';
@@ -12,9 +12,10 @@ import FinalCTA from '../../components/home/FinalCTA';
 import './Home.css';
 
 const Home = () => {
+  const { footerConfig } = useOutletContext();
+
   return (
     <div className="home-page">
-      <Header currentPage="PÁGINA INICIAL" />
       <main>
         <HeroSection />
         <StatsBar />
@@ -26,7 +27,7 @@ const Home = () => {
         <LocationSection />
         <FinalCTA />
       </main>
-      <Footer />
+      <Footer {...footerConfig} />
     </div>
   );
 };
