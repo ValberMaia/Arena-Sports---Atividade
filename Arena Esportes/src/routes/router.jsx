@@ -14,7 +14,6 @@ const router = createBrowserRouter([
         element: <Home />,
         handle: {
           header: { currentPage: 'PÁGINA INICIAL' },
-          footer: {},
         },
       },
       {
@@ -22,7 +21,6 @@ const router = createBrowserRouter([
         element: <Register />,
         handle: {
           header: { currentPage: 'CADASTRO DE CLIENTES' },
-          footer: {},
         },
       },
       {
@@ -30,7 +28,6 @@ const router = createBrowserRouter([
         element: <Announcements />,
         handle: {
           header: { currentPage: 'COMUNICADOS E TORNEIOS' },
-          footer: {},
         },
       },
     ],

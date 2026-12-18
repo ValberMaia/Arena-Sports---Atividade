@@ -46,7 +46,7 @@ const Header = ({ currentPage = 'PÁGINA INICIAL' }) => {
         </nav>
 
         <div className="header-buttons">
-          <Button variant="text" to="/login">Entrar</Button>
+          <Button variant="text" to="/">Entrar</Button>
           <Button variant="primary" arrow to="/cadastro">Cadastre-se</Button>
         </div>
       </div>

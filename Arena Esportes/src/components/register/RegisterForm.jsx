@@ -98,7 +98,7 @@ const RegisterForm = () => {
         </p>
 
         <small>
-          Já faz parte da turma? <a href="/login">Entrar na minha conta</a>
+          Já faz parte da turma? <a href="/">Entrar na minha conta</a>
         </small>
       </div>
 

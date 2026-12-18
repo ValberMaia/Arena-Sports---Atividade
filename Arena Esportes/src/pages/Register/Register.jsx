@@ -1,4 +1,3 @@
-import { useOutletContext } from 'react-router-dom';
 import Footer from '../../components/layout/Footer';
 import RegisterIntro from '../../components/register/RegisterIntro';
 import RegisterForm from '../../components/register/RegisterForm';
@@ -6,7 +5,6 @@ import Breadcrumb from '../../components/common/Breadcrumb';
 import './Register.css';
 
 const Register = () => {
-  const { footerConfig } = useOutletContext();
 
   return (
     <div className="register-page">
@@ -24,7 +22,7 @@ const Register = () => {
         </div>
       </main>
 
-      <Footer {...footerConfig} />
+      <Footer />
     </div>
   );
 };

@@ -7,7 +7,7 @@ const LocationSection = () => (
       <div className="location-copy">
         <h2>Seu ponto de encontro em Tabuleiro do Norte.</h2>
         <ul>
-          <li><img src="/images/icons/map-pin.svg" alt="" /><span><strong>Tabuleiro do Norte, CE</strong><br />Rua do Arco, 120 • endereço fictício</span></li>
+          <li><img src="/images/icons/map-pin.svg" alt="" /><span><strong>Tabuleiro do Norte, CE</strong><br />Rua do Arco, 120 • Próximo ao mercado</span></li>
           <li>
             <img src="/images/icons/user.svg" alt="" />
             <span>

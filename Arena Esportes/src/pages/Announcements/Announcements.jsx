@@ -1,12 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
-import { useOutletContext } from 'react-router-dom';
 import Footer from '../../components/layout/Footer';
 import AnnouncementList from '../../components/announcements/AnnouncementList';
 import { getAnnouncements } from '../../services/announcementsService';
 import './Announcements.css';
 
 const Announcements = () => {
-  const { footerConfig } = useOutletContext();
   const [announcements, setAnnouncements] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -57,7 +55,7 @@ const Announcements = () => {
         )}
       </main>
 
-      <Footer {...footerConfig} />
+      <Footer />
     </div>
   );
 };

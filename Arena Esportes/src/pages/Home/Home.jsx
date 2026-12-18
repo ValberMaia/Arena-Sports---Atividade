@@ -1,4 +1,3 @@
-import { useOutletContext } from 'react-router-dom';
 import Footer from '../../components/layout/Footer';
 import HeroSection from '../../components/home/HeroSection';
 import StatsBar from '../../components/home/StatsBar';
@@ -9,10 +8,21 @@ import EventsSection from '../../components/home/EventsSection';
 import CommunitySection from '../../components/home/CommunitySection';
 import LocationSection from '../../components/home/LocationSection';
 import FinalCTA from '../../components/home/FinalCTA';
+import { useLocation } from 'react-router-dom';
+import { useEffect } from 'react';
 import './Home.css';
 
 const Home = () => {
-  const { footerConfig } = useOutletContext();
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const sectionId = location.hash.substring(1);
+      const section = document.getElementById(sectionId);
+
+      section?.scrollIntoView({ behavior: 'smooth' });
+    }
+  }, [location.hash]);
 
   return (
     <div className="home-page">
@@ -27,7 +37,7 @@ const Home = () => {
         <LocationSection />
         <FinalCTA />
       </main>
-      <Footer {...footerConfig} />
+      <Footer />
     </div>
   );
 };
